@@ -2,7 +2,7 @@
 
 A live, solo-built AI voice-interview SaaS: a real-time AI interviewer that adapts to the candidate, scores answers in ~500 ms, and never asks the same question twice.
 
-🔗 **Live:** [diligentify.com](https://diligentify.com)
+🔗 **Live:** [diligentify.vercel.app](https://diligentify.vercel.app)
 
 > This is a **case study**, not the source. Diligentify is a live commercial product, so the codebase stays private. This repo documents the architecture and the engineering decisions behind it.
 
